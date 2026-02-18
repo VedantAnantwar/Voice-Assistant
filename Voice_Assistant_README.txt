@@ -23,11 +23,14 @@ Tech Stack
 
 Project Structure
 
-Voice-Assistant/ │ ├── server.py # Main Flask backend ├── worker.py #
-AI + Speech processing functions ├── requirements.txt # Python
-dependencies ├── Dockerfile # Docker configuration ├── templates/ # HTML
-frontend files ├── static/ # CSS & JavaScript files └── README.txt #
-Project documentation
+Voice-Assistant/
+│
+├── app.py                # Main application file
+├── requirements.txt      # Python dependencies
+├── Dockerfile            # Docker configuration
+├── README.md             # Project documentation
+└── other project files
+
 
 Installation (Local Setup)
 
